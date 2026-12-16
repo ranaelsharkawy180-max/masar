@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F4F2EC">
+<title>مسار — نظام تشغيل حياتك</title>
+<meta name="description" content="مسار: نظام واحد ذكي يساعدك تنظّم حياتك وشغلك وأهدافك ووقتك، ويقولك إيه أهم خطوة بعد كده وليه.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232A4B45'/%3E%3Cpath d='M9 24c0-6 5-7 7-11 1.6-3.2 4-4 7-4' stroke='%23C9A063' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='9' r='2.6' fill='%23F4F2EC'/%3E%3C/svg%3E">
+<link rel="preload" href="ReemKufi-600-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="Almarai-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<div class="shell" id="shell">
+  <aside class="rail" id="rail" aria-label="أقسام مسار">
+    <a class="brand" href="#/space" aria-label="مسار — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 20 40" width="16" height="34" fill="none">
+          <path d="M10 3v34" stroke="#CFC8B8" stroke-width="1.5" stroke-dasharray="3 4" stroke-linecap="round"/>
+          <circle cx="10" cy="4" r="3" fill="#2A4B45"/>
+          <circle cx="10" cy="20" r="3" fill="#A87B3A"/>
+          <circle cx="10" cy="36" r="2.6" fill="none" stroke="#2A4B45" stroke-width="1.5"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-ar">مسار</span>
+        <span class="brand-en">MASAR</span>
+      </span>
+    </a>
+    <nav class="rail-nav" id="rail-nav"></nav>
+    <div class="rail-foot">
+      <button class="ghost-btn" data-act="open-copilot" data-mode="plan">
+        <span class="dot-brass" aria-hidden="true"></span> اسأل مسار
+      </button>
+      <button class="rail-link" data-act="go" data-route="/settings">الإعدادات</button>
+    </div>
+  </aside>
+
+  <div class="stage">
+    <header class="topbar" id="topbar">
+      <div class="topbar-title" id="topbar-title"></div>
+      <div class="topbar-actions">
+        <button class="icon-btn" data-act="undo" id="undo-btn" title="تراجع" aria-label="تراجع عن آخر تغيير">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M9 7H15a5 5 0 0 1 0 10H8"/><path d="M12 4 9 7l3 3"/></svg>
+        </button>
+        <button class="ghost-btn small" data-act="open-copilot" data-mode="plan">اسأل مسار</button>
+      </div>
+    </header>
+
+    <main id="main" class="main" tabindex="-1"></main>
+  </div>
+</div>
+
+<nav class="tabbar" id="tabbar" aria-label="تنقّل سريع"></nav>
+<button class="fab" data-act="open-copilot" data-mode="plan" aria-label="اسأل مسار">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l1.6 4.4L18 10l-4.4 1.6L12 16l-1.6-4.4L6 10l4.4-1.6Z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8Z"/></svg>
+</button>
+
+<div class="copilot-root" id="copilot-root" hidden></div>
+<div class="overlay-root" id="overlay-root" hidden></div>
+<div class="toast-root" id="toast-root" role="status" aria-live="polite"></div>
+<div class="sr-only" id="live" aria-live="polite"></div>
+
+<script src="util.js"></script>
+<script src="store.js"></script>
+<script src="seed.js"></script>
+<script src="engine.js"></script>
+<script src="views-space.js"></script>
+<script src="views-direction.js"></script>
+<script src="views-work.js"></script>
+<script src="views-time.js"></script>
+<script src="views-progress.js"></script>
+<script src="views-intel.js"></script>
+<script src="forms.js"></script>
+<script src="forms2.js"></script>
+<script src="copilot.js"></script>
+<script src="focus.js"></script>
+<script src="onboarding.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
